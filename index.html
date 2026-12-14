@@ -122,6 +122,14 @@
   body{touch-action:pan-y;position:relative}
   .wrap{width:100%;max-width:1180px}
   *{max-width:100%}
+
+  @media(max-width:900px){
+    .stat b{font-size:26px!important}
+    .stats{border-top:2px solid #141613;border-bottom:1px solid #b9b2a2}
+    .stat{border-left:1px solid #b9b2a2}
+    .stat:nth-child(odd){border-left:none}
+    .stat:nth-child(n+3){border-top:1px solid #b9b2a2}
+  }
 </style>
 </head>
 <body>
