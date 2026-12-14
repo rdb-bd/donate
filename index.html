@@ -10,7 +10,9 @@
 <style>
   :root{--paper:#faf8f3;--ink:#141613;--muted:#6b6f66;--green:#0b5d3b;--line:#ddd8cc;--gold:#a9822f}
   *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
+  html{scroll-behavior:smooth;overflow-x:hidden}
+  body{overflow-x:hidden;max-width:100vw}
+  img,table{max-width:100%}
   body{background:var(--paper);color:var(--ink);font-family:"Inter","Hind Siliguri",sans-serif;font-weight:300;line-height:1.7;-webkit-font-smoothing:antialiased}
   .bn{font-family:"Hind Siliguri",sans-serif}
   a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line)}
@@ -22,7 +24,7 @@
   .topbar .mark span{color:var(--green)}
   .topbar nav{display:flex;gap:28px}
   .topbar nav a{border:none}
-  @media(max-width:700px){.topbar nav{display:none}}
+  @media(max-width:700px){.topbar nav{display:none}.topbar{flex-wrap:wrap;gap:8px}.wrap{padding:0 18px}.hero{padding:56px 0 44px}.stats{grid-template-columns:1fr 1fr}.stat{padding:24px 14px 20px}.stat b{font-size:36px}.number{font-size:30px;word-break:break-all}.number-box{padding:24px 18px}section{padding:56px 0 4px}.quote{padding:60px 0}.method{grid-template-columns:36px 1fr;gap:14px}.method h3{font-size:26px}.row{grid-template-columns:36px 1fr;gap:14px}.row h3{font-size:24px}.sec-head{margin-bottom:32px}footer .foot-grid{gap:28px}}
   /* hero */
   .hero{padding:96px 0 72px}
   .kicker{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--muted);margin-bottom:28px}
